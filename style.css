@@ -254,7 +254,7 @@ main > * {
 @keyframes pulse { 50% { opacity: 0.25; } }
 
 .row-role, .row-tools { font-size: 0.92rem; color: var(--ink-soft); word-break: keep-all; }
-.row-date { font-size: 0.88rem; color: var(--ink-soft); white-space: nowrap; }
+.row-date { font-size: 0.88rem; color: var(--ink-soft); }
 
 .row-link {
   justify-self: end;
