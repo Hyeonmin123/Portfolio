@@ -38,6 +38,7 @@ h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); }
 .status { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; margin: 0.9rem 0 0; font-size: 0.95rem; color: var(--ink-soft); }
 .live { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.85rem; font-weight: 700; color: var(--slime-deep); }
 .live::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--slime-deep); animation: pulse 1.8s ease-in-out infinite; }
+.live.done::before { animation: none; }
 @keyframes pulse { 50% { opacity: 0.25; } }
 @media (prefers-reduced-motion: reduce) { .live::before { animation: none; } .play { transition: none; } }
 .lead { margin: 1rem 0 0; font-size: 1.15rem; color: var(--ink-soft); }
@@ -139,7 +140,7 @@ figcaption { margin-top: 0.5rem; }
 
   <h1>Echofall</h1>
   <p class="sub-title">메아리의 탑</p>
-  <p class="status"><span>2026.09 – 현재</span><span class="live">개발중</span><span>브라우저 퍼즐 플랫포머</span></p>
+  <p class="status"><span>2026.09 – 2026.11</span><span class="live done">완성</span><span>브라우저 퍼즐 플랫포머</span></p>
   <p class="lead"><strong>8초짜리 루프를 반복하는 퍼즐 게임입니다.</strong> 이전 루프의 내 움직임이 메아리로 남아 다음 루프에서 똑같이 움직입니다. 메아리를 발판, 스위치 누름, 레이저 가림막으로 써서 탑의 출구까지 올라갑니다.</p>
 
   <div class="actions">
@@ -380,7 +381,7 @@ figcaption { margin-top: 0.5rem; }
   <section>
     <h2>현재 상태</h2>
     <ul>
-      <li>개발중입니다. 저장소 첫 커밋은 2026-09-23입니다.</li>
+      <li>완성했습니다. 저장소 첫 커밋은 2026-09-23입니다.</li>
       <li>2막과 3막의 재설계는 마무리했습니다.</li>
       <li>4막, 5-3, 5-5, 6-5의 재설계는 진행하지 않았고, 해당 레벨은 그대로 두었습니다.</li>
       <li>막별 난이도 목표는 일부 5·6막 레벨이 예전 설계 그대로라 완전히 맞추지 못했습니다.</li>
