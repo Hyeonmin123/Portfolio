@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Impact Strike | 김현민 QA Portfolio</title>
 <meta name="description" content="공을 쳐서 골을 넣고 상대를 녹아웃시키는 1대1 브라우저 아레나 게임. 캐릭터 10종, 온라인 랭크전과 CPU 대전, 업적과 다시보기">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Impact Strike | 김현민 QA Portfolio">
+<meta property="og:description" content="공을 쳐서 골을 넣고 상대를 녹아웃시키는 1대1 브라우저 아레나 게임. 캐릭터 10종, 온라인 랭크전과 CPU 대전, 업적과 다시보기">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1b33'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%236fe3a5'%3E%EA%B9%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -152,6 +158,7 @@ figcaption { margin-top: 0.5rem; }
 <link rel="stylesheet" href="../../subnav.css">
 </head>
 <body>
+<a class="skip-link" href="#content">본문으로 건너뛰기</a>
 <aside class="subnav">
   <a class="subnav-name" href="../../index.html">김현민</a>
   <a class="subnav-back" href="../../index.html#projects">포트폴리오로 돌아가기</a>
@@ -159,7 +166,7 @@ figcaption { margin-top: 0.5rem; }
   <div class="subnav-contact"><span>이메일</span><a href="mailto:hyeonmin6671@gmail.com">hyeonmin6671@gmail.com</a></div>
 </aside>
 
-<div class="wrap">
+<main class="wrap" id="content">
 
   <h1>Impact Strike</h1>
   <p class="sub-title">공을 쳐서 골을 넣는 1대1 아레나</p>
@@ -196,6 +203,7 @@ figcaption { margin-top: 0.5rem; }
     <h2>캐릭터 10종</h2>
     <p><strong>설계 원칙은 하나입니다. 공의 방향을 정하는 것은 평타뿐입니다.</strong> 스킬은 공을 멈추거나, 끌어오거나, 느리게 하거나, 폭발·벽으로 튕기게만 합니다. 스킬 하나로 골이 나지 않게 하려는 규칙입니다.</p>
     <table class="roster">
+      <caption class="sr-only">캐릭터 10종의 Q, E, 궁극기 스킬</caption>
       <thead>
         <tr><th scope="col">캐릭터</th><th scope="col">Q</th><th scope="col">E</th><th scope="col">궁극기</th></tr>
       </thead>
@@ -295,6 +303,6 @@ figcaption { margin-top: 0.5rem; }
       <li>2대2 모드를 만들어 두었지만 아직 사이트에 공개하지 않았습니다.</li>
     </ul>
   </section>
-</div>
+</main>
 </body>
 </html>

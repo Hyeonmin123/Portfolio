@@ -111,3 +111,42 @@ body { padding-left: var(--subnav-w); }
 
   .subnav-links a[aria-current="page"] { background: rgba(111, 227, 165, 0.2); }
 }
+
+/* Skip link: hidden until it receives keyboard focus */
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  background: #6fe3a5;
+  color: #1c1b33;
+  font-weight: 800;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
+
+/* Text for screen readers only (table captions, badge separators) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Mobile tab row: snap to whole tabs and leave room after the last one */
+@media (max-width: 860px) {
+  .subnav-links {
+    scroll-snap-type: x proximity;
+    scroll-padding-inline: 0.25rem;
+    padding-right: 1rem;
+  }
+  .subnav-links a { scroll-snap-align: start; }
+}

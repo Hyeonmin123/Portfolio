@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>슬라임군 플레이 기록 | 김현민 QA Portfolio</title>
 <meta name="description" content="팀 프로젝트 던전 청소부 슬라임군을 플레이하며 찾은 기능 오류, 화면 간 불일치, UI, 밸런스 문제를 유형별로 정리한 기록">
+<meta property="og:type" content="website">
+<meta property="og:title" content="슬라임군 플레이 기록 | 김현민 QA Portfolio">
+<meta property="og:description" content="팀 프로젝트 던전 청소부 슬라임군을 플레이하며 찾은 기능 오류, 화면 간 불일치, UI, 밸런스 문제를 유형별로 정리한 기록">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231c1b33'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='38' font-weight='700' text-anchor='middle' fill='%236fe3a5'%3E%EA%B9%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -79,7 +85,10 @@ li { margin: 0.35rem 0; }
 .log td.note { width: 34%; color: var(--ink-soft); }
 .log tr.mark td { background: #e3f8ec; }
 .log tr.mark-open td { background: #ebe9fd; }
-.log .none { color: #8c8ba6; }
+.log .none { color: #68677f; }
+.flag { display: inline-block; margin-left: 0.35rem; padding: 0 0.45rem; border: 1px solid currentColor; border-radius: 999px; font-size: 0.72rem; font-weight: 700; line-height: 1.5; white-space: nowrap; vertical-align: 0.1em; }
+.flag.num { color: var(--slime-deep); }
+.flag.open { color: var(--violet); }
 
 .limits { padding-left: 1.2rem; }
 .learn { margin-top: 1.25rem; padding: 0.9rem 1.25rem; background: var(--card); border: 2px solid var(--ink); border-radius: 6px; }
@@ -114,6 +123,7 @@ li { margin: 0.35rem 0; }
 <link rel="stylesheet" href="../../subnav.css">
 </head>
 <body>
+<a class="skip-link" href="#content">본문으로 건너뛰기</a>
 <aside class="subnav">
   <a class="subnav-name" href="../../index.html">김현민</a>
   <a class="subnav-back" href="../../index.html#projects">포트폴리오로 돌아가기</a>
@@ -121,7 +131,7 @@ li { margin: 0.35rem 0; }
   <div class="subnav-contact"><span>이메일</span><a href="mailto:hyeonmin6671@gmail.com">hyeonmin6671@gmail.com</a></div>
 </aside>
 
-<div class="wrap">
+<main class="wrap" id="content">
 
   <h1>슬라임군 플레이 기록</h1>
   <p class="status"><span>던전 청소부 슬라임군 · QA 관점</span><span class="live">개발중</span></p>
@@ -153,13 +163,14 @@ li { margin: 0.35rem 0; }
     </div>
 
     <table class="log">
+      <caption class="sr-only">유형별 대표 사례와 비고</caption>
       <thead>
         <tr><th scope="col">유형</th><th scope="col">대표 사례</th><th scope="col">비고</th></tr>
       </thead>
       <tbody>
-        <tr class="mark"><th scope="rowgroup" rowspan="5">기능 오류</th><td>자동 소환 노드를 활성화하면 소환 쿨타임이 돌기도 전에 소환함. 완전 랜덤 쿨타임이 1초일 때도, 0.3초일 때도 소환함.</td><td class="note"><span class="none">메모 없음</span></td></tr>
+        <tr class="mark"><th scope="rowgroup" rowspan="5">기능 오류</th><td>자동 소환 노드를 활성화하면 소환 쿨타임이 돌기도 전에 소환함. 완전 랜덤 쿨타임이 1초일 때도, 0.3초일 때도 소환함.<span class="flag num"><span class="sr-only"> (</span>숫자 기록<span class="sr-only">)</span></span></td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>런 강화 창을 켜고 도감을 켜면 런 강화 창이 그대로 켜져 있음.</td><td class="note">제안: 한쪽 창은 닫히도록 변경</td></tr>
-        <tr class="mark-open"><td>런 강화 버튼을 누르려 할 때 돈을 벌면 눌림 판정이 바뀌어 누르기 힘듦.</td><td class="note"><span class="memo">[기능 문제]</span></td></tr>
+        <tr class="mark-open"><td>런 강화 버튼을 누르려 할 때 돈을 벌면 눌림 판정이 바뀌어 누르기 힘듦.<span class="flag open"><span class="sr-only"> (</span>미확정<span class="sr-only">)</span></span></td><td class="note"><span class="memo">[기능 문제]</span></td></tr>
         <tr><td>배경 BGM이 한 번 재생된 뒤 잠시 끊겼다가 다시 재생됨.</td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>저장소 최대 개수를 넘어도 계속 채워짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
       </tbody>
@@ -179,13 +190,13 @@ li { margin: 0.35rem 0; }
         <tr><td>새 기능이 추가된 칸을 치우면 다시 볼 수가 없어서 무엇인지 알 수 없음. 2층에서 오염 관련 안내를 넘기고 나니 무엇이었는지 알 수 없음. 3층 도둑쥐도 훔쳐가는 걸 보고 알게 됨.</td><td class="note">제안: 기능 설명을 다시 볼 수 있는 곳 추가</td></tr>
       </tbody>
       <tbody>
-        <tr class="mark"><th scope="rowgroup" rowspan="4">밸런스</th><td>극초반 돈 밸런스가 맞지 않음. 일반 등급 수익은 7원인데 소환 비용이 8원임.</td><td class="note"><span class="none">메모 없음</span></td></tr>
+        <tr class="mark"><th scope="rowgroup" rowspan="4">밸런스</th><td>극초반 돈 밸런스가 맞지 않음. 일반 등급 수익은 7원인데 소환 비용이 8원임.<span class="flag num"><span class="sr-only"> (</span>숫자 기록<span class="sr-only">)</span></span></td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>긴급 배송을 한 번 열면 이송하는 슬라임을 사용할 이유가 없어짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>후반으로 갈수록 고급 소환의 존재가 의미 없어짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
-        <tr class="mark-open"><td>기존에는 아이템 2000개로 코어 10000개도 못 채웠는데 지금은 25000개를 줌.</td><td class="note">의도한 밸런스 수정인지 확인하지 못함 <span class="tbd">[확인 필요]</span></td></tr>
+        <tr class="mark-open"><td>기존에는 아이템 2000개로 코어 10000개도 못 채웠는데 지금은 25000개를 줌.<span class="flag open"><span class="sr-only"> (</span>미확정<span class="sr-only">)</span></span></td><td class="note">의도한 밸런스 수정인지 확인하지 못함 <span class="tbd">[확인 필요]</span></td></tr>
       </tbody>
     </table>
-    <p class="muted">비고 칸에는 원래 기록에 있던 메모와 의견만 옮겼습니다. 초록색 줄은 숫자를 적은 항목, 보라색 줄은 확정하지 않고 표시해 둔 항목입니다. 각 항목이 이후에 수정됐는지는 모릅니다.</p>
+    <p class="muted">비고 칸에는 원래 기록에 있던 메모와 의견만 옮겼습니다. 초록색 줄("숫자 기록" 표시)은 숫자를 적은 항목, 보라색 줄("미확정" 표시)은 확정하지 않고 표시해 둔 항목입니다. 각 항목이 이후에 수정됐는지는 모릅니다.</p>
   </section>
 
   <section id="unsure">
@@ -217,6 +228,6 @@ li { margin: 0.35rem 0; }
     <p class="muted credit">이 페이지를 정리하고 표로 나누는 데는 AI(Claude)의 도움을 받았습니다. 기록 내용은 제가 직접 플레이하면서 Notion에 쓴 것입니다.</p>
   </section>
 
-</div>
+</main>
 </body>
 </html>

@@ -261,7 +261,6 @@ main > * {
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--violet);
-  border-bottom: 2px solid currentColor;
   white-space: nowrap;
 }
 
@@ -397,14 +396,22 @@ footer {
   margin-top: auto;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem 1.1rem;
+  gap: 1.2rem 1.1rem;
 }
 
 .qa-links a {
   font-size: 0.88rem;
   font-weight: 700;
   color: var(--violet);
-  border-bottom: 2px solid currentColor;
+}
+
+/* Card links: 44px tall touch target; the negative margin keeps the layout as it was */
+.qa-links a, .row-link {
+  display: inline-block;
+  padding: 0.7rem 0;
+  margin: -0.7rem 0;
+  text-decoration: underline 2px;
+  text-underline-offset: 0.3em;
 }
 
 .qa-links a:hover { color: var(--ink); }
@@ -416,3 +423,18 @@ footer {
   color: var(--ink-soft);
   word-break: keep-all;
 }
+
+/* Skip link: hidden until it receives keyboard focus */
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  background: var(--slime);
+  color: var(--ink);
+  font-weight: 800;
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: none; }
