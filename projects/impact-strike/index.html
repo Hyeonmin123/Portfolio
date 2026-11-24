@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Impact Strike | 김현민 QA Portfolio</title>
-<meta name="description" content="공을 쳐서 골을 넣고 상대를 넉아웃시키는 1대1 브라우저 아레나 게임. 캐릭터 10종, 온라인 랭크전과 CPU 대전, 업적과 다시보기">
+<meta name="description" content="공을 쳐서 골을 넣고 상대를 녹아웃시키는 1대1 브라우저 아레나 게임. 캐릭터 10종, 온라인 랭크전과 CPU 대전, 업적과 다시보기">
 <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
@@ -164,7 +164,7 @@ figcaption { margin-top: 0.5rem; }
   <h1>Impact Strike</h1>
   <p class="sub-title">공을 쳐서 골을 넣는 1대1 아레나</p>
   <p class="status"><span>2026.11 –</span><span class="live">개발중</span><span>브라우저 대전 게임</span></p>
-  <p class="lead"><strong>공을 쳐서 상대 골문에 넣고, 상대를 밀어 넉아웃시키는 1대1 게임입니다.</strong> 캐릭터마다 Q, E, 궁극기 스킬이 다르고, 5골을 먼저 넣거나 3분 뒤에 앞서 있으면 이깁니다.</p>
+  <p class="lead"><strong>공을 쳐서 상대 골문에 넣고, 상대를 밀어 녹아웃시키는 1대1 게임입니다.</strong> 캐릭터마다 Q, E, 궁극기 스킬이 다르고, 5골을 먼저 넣거나 3분 뒤에 앞서 있으면 이깁니다.</p>
 
   <div class="actions">
     <a class="play" href="https://impact-strike.impactstrike.workers.dev/" target="_blank" rel="noopener">플레이하기<span class="new-tab"> (새 탭)</span></a>
@@ -185,7 +185,7 @@ figcaption { margin-top: 0.5rem; }
     <ul>
       <li>경기장은 2400 × 1400이고, 먼저 5골을 넣으면 이깁니다. 3분이 지나면 점수가 앞선 쪽이 이깁니다.</li>
       <li>평타는 전방위로 공을 칩니다. 상대에게 닿으면 밀어내고 <strong>충격치</strong>를 쌓습니다.</li>
-      <li>충격치가 150에 닿으면 넉아웃되어 4초 동안 빠지고, 그동안 골문이 비어 있습니다.</li>
+      <li>충격치가 150에 닿으면 녹아웃되어 4초 동안 빠지고, 그동안 골문이 비어 있습니다.</li>
       <li>공이 날아올 때 평타 타이밍을 맞추면 받아치기가 되어 공이 더 빠르게 되돌아갑니다.</li>
       <li>공을 치거나 상대에게 충격치를 주면 궁극기 게이지(<kbd>Space</kbd>)가 찹니다. 받아치기는 게이지를 더 줍니다.</li>
       <li>대시는 재사용까지 3초, 평타는 0.8초입니다. 골이 나면 1.5초 멈췄다가 킥오프합니다.</li>
@@ -232,8 +232,8 @@ figcaption { margin-top: 0.5rem; }
       <li>아이언 <small>~899</small></li><li>브론즈 <small>900</small></li><li>실버 <small>1000</small></li><li>골드 <small>1100</small></li><li>플래티넘 <small>1200</small></li><li>다이아 <small>1300</small></li><li>마스터 <small>1450</small></li>
     </ul>
     <ul>
-      <li><strong>점수 조작을 막는 규칙.</strong> 같은 인터넷 주소끼리 한 경기는 점수에 넣지 않고(창이나 계정 두 개로 올리는 것), 같은 두 사람의 점수 경기는 60초 안에 다시 반영하지 않습니다(짜고 치기).</li>
-      <li>업적으로 칭호와 효과(공 꼬리, 골 연출, 넉아웃 연출, 닉네임 효과)를 해금합니다. 최근 경기는 다시보기로 볼 수 있고, 공유하면 서버에 남습니다.</li>
+      <li><strong>점수 조작을 막는 규칙.</strong> 같은 IP끼리 한 경기는 점수에 넣지 않고(창이나 계정 두 개로 올리는 것), 같은 두 사람의 점수 경기는 60초 안에 다시 반영하지 않습니다(짜고 치기).</li>
+      <li>업적으로 칭호와 효과(공 꼬리, 골 연출, 녹아웃 연출, 닉네임 효과)를 해금합니다. 최근 경기는 다시보기로 볼 수 있고, 공유하면 서버에 남습니다.</li>
       <li>CPU 대전은 쉬움, 보통, 어려움이 있고, 8단계 튜토리얼에서 버서커로 시작합니다.</li>
     </ul>
   </section>
@@ -243,7 +243,7 @@ figcaption { margin-top: 0.5rem; }
     <p class="muted">게임 설정 파일에 남은 변경 기록 중 이유가 적힌 것입니다.</p>
     <div class="bugs">
       <article class="bug">
-        <div class="bug-head"><h3>나이트 도발이 너무 셈</h3><span class="tag">2026-11-21</span></div>
+        <div class="bug-head"><h3>나이트 ‘도발’이 과도하게 강함</h3><span class="tag">2026-11-21</span></div>
         <dl class="fields">
           <dt>문제</dt><dd>도발에 걸리면 아무것도 못 해서 피드백에서 너무 세다는 평이 나왔습니다.</dd>
           <dt class="fix">조정</dt><dd>지속 1.2초에서 0.8초, 반경 280에서 230, 재사용 9초에서 11초.</dd>
@@ -267,7 +267,7 @@ figcaption { margin-top: 0.5rem; }
         <div class="bug-head"><h3>시작하자마자 골이 나는 킥오프</h3></div>
         <dl class="fields">
           <dt>문제</dt><dd>킥오프 자리가 가까워 시작하자마자 스킬 한 번에 골이 났습니다.</dd>
-          <dt class="fix">조정</dt><dd>캐릭터 자리를 중앙에서 370에서 650으로 옮기고, 공은 가운데 선 위에서 무작위로 놓아 두 캐릭터와 거리가 같게 했습니다.</dd>
+          <dt class="fix">조정</dt><dd>캐릭터의 킥오프 자리를 중앙에서 370 떨어진 곳에서 650 떨어진 곳으로 옮기고, 공은 가운데 선 위에서 무작위로 놓아 두 캐릭터와 거리가 같게 했습니다.</dd>
         </dl>
       </article>
       <article class="bug">

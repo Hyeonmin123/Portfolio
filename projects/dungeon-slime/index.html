@@ -132,22 +132,22 @@ li { margin: 0.35rem 0; }
 
   <section id="log">
     <h2>유형별로 나눈 기록</h2>
-    <p class="muted">Notion에 적은 항목을 네 가지 유형으로 나눴습니다. 문장은 원래 기록에 가깝게 줄여 옮겼고, 숫자는 적은 그대로 두었습니다.</p>
+    <p class="muted">Notion에 적은 항목을 네 가지 유형으로 나눴습니다. 문장은 원래 기록의 뜻을 유지하면서 보고서 문체로 다듬었고, 숫자는 적은 그대로 두었습니다.</p>
 
     <div class="split">
       <div class="hl num">
         <h3>조건을 숫자로 적은 것</h3>
         <ul>
           <li>자동 소환 노드를 켜면 쿨타임이 돌기도 전에 소환함. 완전 랜덤 쿨타임이 1초일 때도, 0.3초일 때도 소환함.</li>
-          <li>극 초반에 일반 등급은 7원을 얻고 소환은 8원을 버림.</li>
-          <li>기존에는 아이템 2000개로 코어 10000개도 못 채웠는데 지금은 25000개를 줌. 밸런스가 수정된 건지는 모르겠음. <span class="tbd">[확인 필요]</span></li>
+          <li>극초반에 일반 등급 수익은 7원인데 소환 비용이 8원임.</li>
+          <li>기존에는 아이템 2000개로 코어 10000개도 못 채웠는데 지금은 25000개를 줌. 의도한 밸런스 수정인지는 확인하지 못함. <span class="tbd">[확인 필요]</span></li>
         </ul>
       </div>
       <div class="hl open">
         <h3>확정하지 않고 표시해 둔 것</h3>
         <ul>
           <li>돈을 벌면 런 강화 버튼의 눌림 판정이 바뀜. <span class="memo">[기능 문제]</span></li>
-          <li>코어를 25000개 주는 것이 밸런스 수정인지는 모름. <span class="tbd">[확인 필요]</span></li>
+          <li>코어를 25000개 주는 것이 밸런스 수정인지는 확인하지 못함. <span class="tbd">[확인 필요]</span></li>
         </ul>
       </div>
     </div>
@@ -158,31 +158,31 @@ li { margin: 0.35rem 0; }
       </thead>
       <tbody>
         <tr class="mark"><th scope="rowgroup" rowspan="5">기능 오류</th><td>자동 소환 노드를 활성화하면 소환 쿨타임이 돌기도 전에 소환함. 완전 랜덤 쿨타임이 1초일 때도, 0.3초일 때도 소환함.</td><td class="note"><span class="none">메모 없음</span></td></tr>
-        <tr><td>런 강화 창을 켜고 도감을 켜면 런 강화 창이 그대로 켜져 있음.</td><td class="note">한쪽은 꺼지는 게 좋을 듯</td></tr>
+        <tr><td>런 강화 창을 켜고 도감을 켜면 런 강화 창이 그대로 켜져 있음.</td><td class="note">제안: 한쪽 창은 닫히도록 변경</td></tr>
         <tr class="mark-open"><td>런 강화 버튼을 누르려 할 때 돈을 벌면 눌림 판정이 바뀌어 누르기 힘듦.</td><td class="note"><span class="memo">[기능 문제]</span></td></tr>
         <tr><td>배경 BGM이 한 번 재생된 뒤 잠시 끊겼다가 다시 재생됨.</td><td class="note"><span class="none">메모 없음</span></td></tr>
-        <tr><td>저장소 개수를 넘겨도 채워짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
+        <tr><td>저장소 최대 개수를 넘어도 계속 채워짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
       </tbody>
       <tbody>
-        <tr><th scope="rowgroup" rowspan="3">화면 간 동작 불일치</th><td>도감과 도움말 화면에서는 시간이 흐르지 않고(청소하는 슬라임들이 일을 안 함), 화면을 나가면 시간이 스킵됨. 런 강화와 성장의 나무 화면에서는 시간이 흐름.</td><td class="note">통일할 필요 있음</td></tr>
-        <tr><td>도감 화면은 빈 공간을 클릭하면 꺼지는데 성장의 나무는 빈 공간을 클릭해도 안 꺼짐.</td><td class="note">통일하는 게 좋을 듯</td></tr>
+        <tr><th scope="rowgroup" rowspan="3">화면 간 동작 불일치</th><td>도감과 도움말 화면에서는 시간이 흐르지 않고(청소하는 슬라임들이 일을 안 함), 화면을 나가면 시간이 스킵됨. 런 강화와 성장의 나무 화면에서는 시간이 흐름.</td><td class="note">제안: 화면별 시간 흐름 방식 통일</td></tr>
+        <tr><td>도감 화면은 빈 공간을 클릭하면 꺼지는데 성장의 나무는 빈 공간을 클릭해도 안 꺼짐.</td><td class="note">제안: 빈 공간 클릭 동작 통일</td></tr>
         <tr><td>도움말 일부 구간에 커스텀 마우스 커서가 적용 안 됨. 보스, 포탈도 커스텀 커서 적용 안 됨.</td><td class="note"><span class="none">메모 없음</span></td></tr>
       </tbody>
       <tbody>
         <tr><th scope="rowgroup" rowspan="8">UI 문제</th><td>기본 커스텀 커서와 청소할 때 커서 모양의 크기 차이가 있음.</td><td class="note"><span class="memo">[사이즈 통일]</span></td></tr>
-        <tr><td>커스텀 커서가 생각보다 작고 위장색이라 빠르게 움직이면 잘 안 보임.</td><td class="note"><span class="none">메모 없음</span></td></tr>
+        <tr><td>커스텀 커서가 생각보다 작고 배경과 색이 비슷해 빠르게 움직이면 잘 안 보임.</td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>모든 버튼 끝자락에 마우스를 대면 버튼 눌리는 모션이 연달아 보임.</td><td class="note"><span class="memo">[보기 불편한 정도]</span></td></tr>
         <tr><td>텍스트가 버튼 밖으로 나감.</td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>UI 겹침이 조금 있음.</td><td class="note"><span class="none">메모 없음</span></td></tr>
-        <tr><td>타이틀 UI에서 "던전 청소부"만 동떨어진 느낌.</td><td class="note">"슬라임군"처럼 제목으로 구분하면 좋을 듯</td></tr>
+        <tr><td>타이틀 UI에서 "던전 청소부"만 동떨어진 느낌.</td><td class="note">제안: "슬라임군"처럼 제목으로 구분</td></tr>
         <tr><td>던전 3층 "도둑쥐"가 후반부에 가면 화면이 복잡해서 보이지 않음.</td><td class="note"><span class="none">메모 없음</span></td></tr>
-        <tr><td>새 기능이 추가된 칸을 치우면 다시 볼 수가 없어서 무엇인지 알 수 없음. 2층에서 오염 관련 안내를 넘기고 나니 무엇이었는지 알 수 없음. 3층 도둑쥐도 훔쳐가는 걸 보고 알게 됨.</td><td class="note">기능 설명을 다시 볼 수 있는 곳이 있으면 좋을 듯</td></tr>
+        <tr><td>새 기능이 추가된 칸을 치우면 다시 볼 수가 없어서 무엇인지 알 수 없음. 2층에서 오염 관련 안내를 넘기고 나니 무엇이었는지 알 수 없음. 3층 도둑쥐도 훔쳐가는 걸 보고 알게 됨.</td><td class="note">제안: 기능 설명을 다시 볼 수 있는 곳 추가</td></tr>
       </tbody>
       <tbody>
-        <tr class="mark"><th scope="rowgroup" rowspan="4">밸런스</th><td>극 초반 돈 밸런스가 안 맞음. 일반 등급은 7원 얻고 소환은 8원 버림.</td><td class="note"><span class="none">메모 없음</span></td></tr>
+        <tr class="mark"><th scope="rowgroup" rowspan="4">밸런스</th><td>극초반 돈 밸런스가 맞지 않음. 일반 등급 수익은 7원인데 소환 비용이 8원임.</td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>긴급 배송을 한 번 열면 이송하는 슬라임을 사용할 이유가 없어짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
         <tr><td>후반으로 갈수록 고급 소환의 존재가 의미 없어짐.</td><td class="note"><span class="none">메모 없음</span></td></tr>
-        <tr class="mark-open"><td>기존에는 아이템 2000개로 코어 10000개도 못 채웠는데 지금은 25000개를 줌.</td><td class="note">밸런스가 수정된 건지는 모르겠음 <span class="tbd">[확인 필요]</span></td></tr>
+        <tr class="mark-open"><td>기존에는 아이템 2000개로 코어 10000개도 못 채웠는데 지금은 25000개를 줌.</td><td class="note">의도한 밸런스 수정인지 확인하지 못함 <span class="tbd">[확인 필요]</span></td></tr>
       </tbody>
     </table>
     <p class="muted">비고 칸에는 원래 기록에 있던 메모와 의견만 옮겼습니다. 초록색 줄은 숫자를 적은 항목, 보라색 줄은 확정하지 않고 표시해 둔 항목입니다. 각 항목이 이후에 수정됐는지는 모릅니다.</p>
@@ -198,9 +198,9 @@ li { margin: 0.35rem 0; }
   <section id="ideas">
     <h2>개선 제안</h2>
     <ul>
-      <li>런 강화를 더 많이 할 수 있으면 좋을 듯. 런 강화에서 한 번에 5~10레벨씩 올리는 기능이 있으면 좋을 듯.</li>
-      <li>소환 확률같이 굳이 항상 띄울 필요 없는 건 접었다가 펴는 기능을 추가하면 좋을 듯.</li>
-      <li>성장의 나무를 다 채운 후 엔딩 연출이 있으면 좋을 듯. 지금은 성장의 나무 마지막을 채우면 바로 엔딩 화면이 뜸.</li>
+      <li>런 강화를 더 많이 할 수 있게 하고, 한 번에 5~10레벨씩 올리는 기능을 추가.</li>
+      <li>소환 확률처럼 항상 띄울 필요가 없는 정보는 접었다 펼 수 있는 기능을 추가.</li>
+      <li>성장의 나무를 다 채운 뒤의 엔딩 연출을 추가. 지금은 성장의 나무 마지막을 채우면 바로 엔딩 화면이 뜸.</li>
     </ul>
   </section>
 
