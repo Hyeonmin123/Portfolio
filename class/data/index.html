@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>데이터 분석 | 포트폴리오 과제</title>
+<meta name="description" content="인스타그램 계정 인사이트 분석">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../class.css">
+</head>
+<body>
+<main class="page">
+<a class="back" href="../">목록으로</a>
+<h1>데이터 분석</h1>
+<p class="sub">인스타그램 계정 "오늘의 잡다한 정보" 운영 결과</p>
+<p>2026년 9월부터 운영한 인스타그램 계정의 인사이트 화면을 보고, 어떤 사람이 봤는지와 어떤 게시물이 많이 보였는지를 정리했습니다. 계정은 릴스와 사진 캐러셀을 GitHub Actions로 자동 발행하는 방식으로 운영했고, 게시물은 2026-09-03부터 2026-10-10까지 올렸습니다.</p>
+
+<h2>원자료</h2>
+<figure>
+<img src="insights.png" alt="인스타그램 계정 인사이트 화면. 조회수 2,649, 조회한 사람 2,116, 반응 8, 인기 콘텐츠 5개의 조회수가 보인다." width="751" height="942" loading="lazy">
+<figcaption>인스타그램 계정 인사이트 캡처, 전체 기간 기준</figcaption>
+</figure>
+<div class="table-wrap "><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody>
+<tr><td>집계 기간</td><td>전체 기간 (게시물 업로드 2026-09-03 ~ 2026-10-10)</td></tr>
+<tr><td>조회수</td><td>2,649</td></tr>
+<tr><td>조회 비중</td><td>팔로워 4.1%, 팔로워가 아닌 사람 95.9%</td></tr>
+<tr><td>조회한 사람</td><td>2,116</td></tr>
+<tr><td>반응</td><td>8 (팔로워 0%, 팔로워가 아닌 사람 100%)</td></tr>
+<tr><td>참여한 계정</td><td>8</td></tr>
+<tr><td>콘텐츠 유형</td><td>릴스 100%</td></tr>
+</tbody></table></div>
+
+<h2>계산한 값</h2>
+<div class="table-wrap mid"><table><thead><tr><th>지표</th><th>계산</th><th>값</th></tr></thead><tbody>
+<tr><td>1인당 조회</td><td>조회수 2,649 ÷ 조회한 사람 2,116</td><td>약 1.25회</td></tr>
+<tr><td>반응률</td><td>반응 8 ÷ 조회수 2,649</td><td>약 0.30%</td></tr>
+<tr><td>팔로워 조회수</td><td>2,649 × 4.1%</td><td>약 109회</td></tr>
+<tr><td>상위 5개 비중</td><td>상위 5개 조회수 합 625 ÷ 2,649</td><td>약 23.6%</td></tr>
+</tbody></table></div>
+
+<h2>조회수 상위 콘텐츠</h2>
+<div class="table-wrap mid"><table><thead><tr><th class="num">순위</th><th>게시물</th><th>올린 날</th><th class="num">조회수</th><th></th></tr></thead><tbody>
+<tr><td class="num">1</td><td>첫 광견병 백신 환자는 9살 소년이었다?</td><td>9월 30일</td><td class="num">130</td><td><span class="bar" style="width:120px"></span></td></tr>
+<tr><td class="num">2</td><td>셰익스피어는 자기 이름을 매번 다르게 썼다?</td><td>10월 9일</td><td class="num">127</td><td><span class="bar" style="width:117px"></span></td></tr>
+<tr><td class="num">3</td><td>처칠은 노벨상을 받았다?</td><td>9월 23일</td><td class="num">124</td><td><span class="bar" style="width:114px"></span></td></tr>
+<tr><td class="num">4</td><td>프랭클린은 발명품에 특허를 안 냈다?</td><td>10월 2일</td><td class="num">122</td><td><span class="bar" style="width:113px"></span></td></tr>
+<tr><td class="num">5</td><td>세종대왕은 고기 덕후였다?</td><td>9월 23일</td><td class="num">122</td><td><span class="bar" style="width:113px"></span></td></tr>
+</tbody></table></div>
+
+<h2>읽은 내용</h2>
+<h3>조회는 거의 추천 노출에서 나왔다</h3>
+<p>조회의 95.9%가 팔로워가 아닌 사람이었습니다. 계정을 구독해서 본 사람보다 릴스 탭 같은 추천 화면에서 지나가다 본 사람이 대부분이라는 뜻입니다. 1인당 조회도 약 1.25회로, 같은 사람이 여러 번 다시 본 경우는 적었습니다.</p>
+<h3>보기는 했지만 반응은 거의 없었다</h3>
+<p>조회 2,649회에 반응은 8회로 반응률이 약 0.3%였습니다. 팔로워의 반응은 0이었습니다. 추천으로 들어온 사람이 영상을 보고 지나갈 뿐 좋아요나 팔로우까지 이어지지 않았고, 그래서 팔로워 비중도 4.1%에 머물렀습니다.</p>
+<h3>상위 게시물은 모두 주제를 바꾼 뒤의 것이었다</h3>
+<p>9월 21일에 주제를 "인물·위인의 의외의 사실"로 바꾸고 Pixabay 사진과 나레이션을 넣은 릴스로 형식을 바꿨습니다. 조회수 상위 5개는 모두 9월 23일 이후에 올린 게시물이었고, 모두 이름이 알려진 인물에 대한 질문형 제목이었습니다. 9월 초에 올린 노트 형식 게시물은 상위권에 없었습니다.</p>
+<p>다만 상위 5개의 조회수가 122~130회로 거의 차이가 없어서, 어느 한 소재가 특별히 잘 된 것은 아닙니다. 상위 5개를 합쳐도 전체 조회의 약 23.6%였습니다.</p>
+
+<h2>다음에 확인할 것</h2>
+<ul>
+<li>게시물별 평균 시청 시간. 9월 8일 확인 때 약 4초였는데, 포맷을 바꾼 뒤 얼마나 늘었는지는 이번 캡처에 없습니다.</li>
+<li>주제 전환 전후의 게시물당 평균 조회수 비교. 전체 기간 누적 값만으로는 전후를 나눠 볼 수 없습니다.</li>
+<li>마지막에 팔로우를 권하는 장면을 넣었을 때 반응률이 달라지는지.</li>
+</ul>
+
+<h2>한계</h2>
+<p>캡처 한 장의 전체 기간 누적 값으로 본 결과라서 날짜별 추이는 알 수 없습니다. 팔로워 수와 사진 캐러셀의 성과도 이 화면에는 나오지 않습니다.</p>
+
+</main>
+<footer>김현민</footer>
+</body>
+</html>
