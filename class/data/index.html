@@ -3,71 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>데이터 분석 | 포트폴리오 과제</title>
-<meta name="description" content="인스타그램 계정 인사이트 분석">
+<title>모바일인덱스 실시간 순위 데이터 분석 | 포트폴리오 과제</title>
+<meta name="description" content="모바일인덱스 실시간 순위 데이터 분석 및 추천 게임 선정">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../class.css">
 </head>
 <body>
-<main class="page">
+<main class="page data-page">
 <a class="back" href="../">목록으로</a>
-<h1>데이터 분석</h1>
-<p class="sub">인스타그램 계정 "오늘의 잡다한 정보" 운영 결과</p>
-<p>2026년 9월부터 운영한 인스타그램 계정의 인사이트 화면을 보고, 어떤 사람이 봤는지와 어떤 게시물이 많이 보였는지를 정리했습니다. 계정은 릴스와 사진 캐러셀을 GitHub Actions로 자동 발행하는 방식으로 운영했고, 게시물은 2026-09-03부터 2026-10-10까지 올렸습니다.</p>
-
-<h2>원자료</h2>
-<figure>
-<img src="insights.png" alt="인스타그램 계정 인사이트 화면. 조회수 2,649, 조회한 사람 2,116, 반응 8, 인기 콘텐츠 5개의 조회수가 보인다." width="751" height="942" loading="lazy">
-<figcaption>인스타그램 계정 인사이트 캡처, 전체 기간 기준</figcaption>
-</figure>
-<div class="table-wrap "><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody>
-<tr><td>집계 기간</td><td>전체 기간 (게시물 업로드 2026-09-03 ~ 2026-10-10)</td></tr>
-<tr><td>조회수</td><td>2,649</td></tr>
-<tr><td>조회 비중</td><td>팔로워 4.1%, 팔로워가 아닌 사람 95.9%</td></tr>
-<tr><td>조회한 사람</td><td>2,116</td></tr>
-<tr><td>반응</td><td>8 (팔로워 0%, 팔로워가 아닌 사람 100%)</td></tr>
-<tr><td>참여한 계정</td><td>8</td></tr>
-<tr><td>콘텐츠 유형</td><td>릴스 100%</td></tr>
-</tbody></table></div>
-
-<h2>계산한 값</h2>
-<div class="table-wrap mid"><table><thead><tr><th>지표</th><th>계산</th><th>값</th></tr></thead><tbody>
-<tr><td>1인당 조회</td><td>조회수 2,649 ÷ 조회한 사람 2,116</td><td>약 1.25회</td></tr>
-<tr><td>반응률</td><td>반응 8 ÷ 조회수 2,649</td><td>약 0.30%</td></tr>
-<tr><td>팔로워 조회수</td><td>2,649 × 4.1%</td><td>약 109회</td></tr>
-<tr><td>상위 5개 비중</td><td>상위 5개 조회수 합 625 ÷ 2,649</td><td>약 23.6%</td></tr>
-</tbody></table></div>
-
-<h2>조회수 상위 콘텐츠</h2>
-<div class="table-wrap mid"><table><thead><tr><th class="num">순위</th><th>게시물</th><th>올린 날</th><th class="num">조회수</th><th></th></tr></thead><tbody>
-<tr><td class="num">1</td><td>첫 광견병 백신 환자는 9살 소년이었다?</td><td>9월 30일</td><td class="num">130</td><td><span class="bar" style="width:120px"></span></td></tr>
-<tr><td class="num">2</td><td>셰익스피어는 자기 이름을 매번 다르게 썼다?</td><td>10월 9일</td><td class="num">127</td><td><span class="bar" style="width:117px"></span></td></tr>
-<tr><td class="num">3</td><td>처칠은 노벨상을 받았다?</td><td>9월 23일</td><td class="num">124</td><td><span class="bar" style="width:114px"></span></td></tr>
-<tr><td class="num">4</td><td>프랭클린은 발명품에 특허를 안 냈다?</td><td>10월 2일</td><td class="num">122</td><td><span class="bar" style="width:113px"></span></td></tr>
-<tr><td class="num">5</td><td>세종대왕은 고기 덕후였다?</td><td>9월 23일</td><td class="num">122</td><td><span class="bar" style="width:113px"></span></td></tr>
-</tbody></table></div>
-
-<h2>읽은 내용</h2>
-<h3>조회는 거의 추천 노출에서 나왔다</h3>
-<p>조회의 95.9%가 팔로워가 아닌 사람이었습니다. 계정을 구독해서 본 사람보다 릴스 탭 같은 추천 화면에서 지나가다 본 사람이 대부분이라는 뜻입니다. 1인당 조회도 약 1.25회로, 같은 사람이 여러 번 다시 본 경우는 적었습니다.</p>
-<h3>보기는 했지만 반응은 거의 없었다</h3>
-<p>조회 2,649회에 반응은 8회로 반응률이 약 0.3%였습니다. 팔로워의 반응은 0이었습니다. 추천으로 들어온 사람이 영상을 보고 지나갈 뿐 좋아요나 팔로우까지 이어지지 않았고, 그래서 팔로워 비중도 4.1%에 머물렀습니다.</p>
-<h3>상위 게시물은 모두 주제를 바꾼 뒤의 것이었다</h3>
-<p>9월 21일에 주제를 "인물·위인의 의외의 사실"로 바꾸고 Pixabay 사진과 나레이션을 넣은 릴스로 형식을 바꿨습니다. 조회수 상위 5개는 모두 9월 23일 이후에 올린 게시물이었고, 모두 이름이 알려진 인물에 대한 질문형 제목이었습니다. 9월 초에 올린 노트 형식 게시물은 상위권에 없었습니다.</p>
-<p>다만 상위 5개의 조회수가 122~130회로 거의 차이가 없어서, 어느 한 소재가 특별히 잘 된 것은 아닙니다. 상위 5개를 합쳐도 전체 조회의 약 23.6%였습니다.</p>
-
-<h2>다음에 확인할 것</h2>
+<header class="doc-head"><h1>모바일인덱스 실시간 순위 데이터 분석 및 추천 게임 선정</h1></header>
+<h2>1. 분석 개요</h2>
+<ul><li><strong>분석 데이터</strong>: 모바일인덱스 실시간 게임 매출 순위 스냅샷 (2026-09-17 vs 2026-10-01)
+</li><li><strong>분석 목적</strong>: 2일간의 데이터 변동 추이를 바탕으로 시장 트렌드를 파악하고, 현재 시점에서 직접 플레이하여 분석할 가치가 가장 높은 게임을 선정 및 타당성 검토.
+</li></ul>
+<h2>2. 결론: 어떤 게임을 플레이해야 하는가?</h2>
+<p><strong>선정 게임: &lt;트릭컬 리바이브&gt;</strong></p>
+<h3>[선정 근거]</h3>
+<ol start="1"><li><strong>압도적인 매출 순위 역주행 데이터</strong>
 <ul>
-<li>게시물별 평균 시청 시간. 9월 8일 확인 때 약 4초였는데, 포맷을 바꾼 뒤 얼마나 늘었는지는 이번 캡처에 없습니다.</li>
-<li>주제 전환 전후의 게시물당 평균 조회수 비교. 전체 기간 누적 값만으로는 전후를 나눠 볼 수 없습니다.</li>
-<li>마지막에 팔로우를 권하는 장면을 넣었을 때 반응률이 달라지는지.</li>
-</ul>
-
-<h2>한계</h2>
-<p>캡처 한 장의 전체 기간 누적 값으로 본 결과라서 날짜별 추이는 알 수 없습니다. 팔로워 수와 사진 캐러셀의 성과도 이 화면에는 나오지 않습니다.</p>
-
+<li>구글 플레이 스토어 기준, 9월 17일 <strong>36위</strong>에서 10월 1일 <strong>6위</strong>로 불과 2주 만에 <strong>30계단 급등</strong>.
+</li><li>단순 유입 증가 수준을 넘어, 매출 Top 10 진입이라는 파급력을 보여줌.
+</li></ul>
+</li><li><strong>대규모 프로모션과 BM 간의 연계 구조</strong>
+<ul>
+<li>10월 1일 자 표기명: <code>트릭컬 리바이브 - 3주년 600뽑기 증정</code>
+</li><li>'3주년 600뽑기'라는 파격적인 유입용 리워드를 제시함과 동시에 매출 순위를 6위까지 끌어올린 점은, 대규모 퍼주기식 이벤트가 실제 과금 상품(한정 패키지, 신규 캐릭터 획득 BM 등)과 매우 정교하게 연결되어 있음을 시사함.
+</li></ul>
+</li></ol>
+<h3>[플레이를 통해 분석할 핵심 포인트]</h3>
+<ul><li><strong>온보딩 및 리텐션 기획</strong>: 600회라는 대량의 가차 재화를 어떤 방식으로 지급하며, 이를 받은 신규/복귀 유저가 초반에 이탈하지 않고 정착하도록 설계한 UX 동선 확인.
+</li><li><strong>BM 패키지 구조</strong>: 대규모 이벤트 기간 매출을 극대화한 패키지의 가격대, 구성품 비중, 한정 BM의 세일즈 포인트 분석.
+</li><li><strong>서브컬처 팬덤 케어</strong>: 출시 후 시간이 지난 서비스에서 주년 이벤트를 계기로 커뮤니티 화제성과 매출을 동시에 잡는 라이브 운영 노하우 체득.
+</li></ul>
+<h2>3. 추가 시장 동향 및 인사이트</h2>
+<h3>(1) 신작의 초기 흥행 및 지배력</h3>
+<ul><li><strong>&lt;이클립스: 더 어웨이크닝&gt;</strong>: 9월 17일 양대 스토어(구글/앱스토어) 동시에 1위로 신규 진입한 뒤, 10월 1일에도 구글 2위·앱스토어 9위를 지키며 상위권 안착에 성공.
+</li><li><strong>&lt;제우스: 오만의 신&gt;</strong>: 9월 17일(구글 2위, 앱스토어 2위) 대비 10월 1일(구글 1위, 앱스토어 4위)에도 최상위권을 견고하게 유지 중. 최신 모바일 시장의 트렌디한 BM과 초기 유저 확보 전략을 볼 때 반드시 참고해야 할 신작 라인업임.
+</li></ul>
+<h3>(2) 캐주얼 &amp; 합성(Merge) 장르의 확고한 지분</h3>
+<ul><li>기존 모바일 시장을 독점하던 대형 MMORPG나 수집형 RPG 외에도 <strong>합성/머지 및 퍼즐 장르</strong>가 중상위권(10~25위)에 촘촘하게 포진함.
+</li><li>&lt;가십하버&gt;, &lt;테이스티 트레블&gt;, &lt;씨사이드 익스케이프&gt;, &lt;꿈의 정원&gt;, &lt;로얄 매치&gt; 등이 양대 스토어에서 꾸준한 매출을 기록 중.
+</li><li>과금 피로도가 높은 RPG 대신 비교적 가벼운 인앱 결제 모델을 갖춘 캐주얼 파이프라인의 성장세가 지속되고 있음을 보여줌.
+</li></ul>
+<h3>(3) 특정 업데이트에 따른 순위 격동 (명조: 워더링 웨이브)</h3>
+<ul><li><strong>&lt;명조: 워더링 웨이브&gt;</strong>의 경우, 9월 17일 구글 15위권 수준에서 10월 1일 <strong>앱스토어 매출 1위</strong>로 폭발적인 상승을 기록함 (구글은 22위).
+</li><li>신규 캐릭터/버전 업데이트 주기에 따라 매출 순위가 급상승하는 수집형 서브컬처 RPG 특유의 강한 매출 픽(Peak) 형태를 대표적으로 보여주는 사례.
+</li></ul>
+<h2>4. 종합 요약</h2>
+<p>현재 모바일 게임 시장은 <strong>1) 신작의 초기 시장 점유</strong>, <strong>2) 합성/캐주얼 장르의 장기 흥행</strong>, <strong>3) 라이브 서비스의 대규모 이벤트 역주행</strong>이라는 세 가지 축으로 움직이고 있습니다.</p>
+<p>이 중에서도 라이브 서비스 게임의 복귀 기획과 매출 창출 메커니즘을 가장 직접적이고 극적으로 확인할 수 있는 사례는 <strong>&lt;트릭컬 리바이브&gt;</strong>입니다. 따라서 해당 게임을 직접 플레이하며 인게임 이벤트 구조와 BM 전략을 분석하는 것이 가장 타당하다는 결론을 내립니다.</p>
 </main>
-<footer>김현민</footer>
+<footer class="data-page">김현민</footer>
 </body>
 </html>

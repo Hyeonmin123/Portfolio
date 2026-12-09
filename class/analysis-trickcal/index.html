@@ -4,26 +4,34 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>트릭컬 리바이브 분석 | 포트폴리오 과제</title>
-<meta name="description" content="트릭컬 리바이브 QA 관점 게임 분석서">
+<meta name="description" content="트릭컬 리바이브 게임 분석서">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../class.css">
 </head>
 <body>
 <main class="page">
 <a class="back" href="../">목록으로</a>
+<header class="doc-head">
 <h1>트릭컬 리바이브 QA 관점 게임 분석서</h1>
-<dl class="meta">
-<dt>개발사</dt><dd>에피드게임즈</dd>
-<dt>장르</dt><dd>수집형 RPG</dd>
-<dt>플랫폼</dt><dd>모바일 (Android / iOS)</dd>
-<dt>분석 기간</dt><dd>2026-10-26 ~</dd>
-<dt>게임 버전</dt><dd>1.6.70-Production</dd>
-<dt>작성일</dt><dd>2026-10-29</dd>
-</dl>
+<p class="lede">에피드게임즈의 수집형 RPG를 2026년 10월 26일부터 플레이하며 정리했습니다.</p>
+</header>
+
+<section class="verdict" aria-labelledby="h-verdict">
+<h2 id="h-verdict">결론</h2>
+<ul>
+<li><strong>종합 평가</strong>: 카드 성장과 캐릭터 수집을 결합한 개성 있는 수집형 RPG</li>
+<li><strong>가장 인상적인 점</strong>: 스테이지마다 달라지는 카드 선택과 성장 과정</li>
+<li><strong>개선 제안</strong>: 초반 이벤트·상점 정보를 우선순위에 따라 정리</li>
+<li><strong>QA 관점에서 확인할 핵심 리스크</strong>: 전투 이탈, 재화 구매, 모집 결과 처리</li>
+</ul>
+</section>
 
 <h2>게임 개요</h2>
-<div class="table-wrap "><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<div class="table-wrap kv"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>게임명 / 개발사</td><td>트릭컬 리바이브 / 에피드게임즈</td></tr>
 <tr><td>장르 / 플랫폼</td><td>수집형 RPG / 모바일</td></tr>
 <tr><td>분석 기간 / 버전</td><td>2026-10-26 ~ / 1.6.70-Production</td></tr>
@@ -47,6 +55,7 @@
 <tr><td>무료·유료 엘리프</td><td>콘텐츠·결제</td><td>모집·상품 구매</td><td>유저 자산과 결제 신뢰 손실</td></tr>
 </tbody></table></div>
 <ul>
+<li><strong>핵심 시스템 간 연결</strong>: 왕사탕으로 모험에 들어가 스테이지 코인으로 카드를 골라 사도를 키우고, 콘텐츠와 결제로 얻은 엘리프로 새 사도를 모집해 상위 콘텐츠에 다시 도전한다.</li>
 <li><strong>확률·시간·결제 관련 특이점</strong>: 모집 확률, 사탕 자동 충전, 이벤트 종료, 무료·유료 엘리프 사용처 확인 필요</li>
 </ul>
 
@@ -61,15 +70,7 @@
 <li><strong>아쉬운 점</strong>: 이벤트와 상품이 많아 처음에는 정보가 복잡하게 느껴질 수 있음</li>
 </ul>
 
-<h2>결론</h2>
-<ul>
-<li><strong>종합 평가</strong>: 카드 성장과 캐릭터 수집을 결합한 개성 있는 수집형 RPG</li>
-<li><strong>가장 인상적인 점</strong>: 스테이지마다 달라지는 카드 선택과 성장 과정</li>
-<li><strong>개선 제안</strong>: 초반 이벤트·상점 정보를 우선순위에 따라 정리</li>
-<li><strong>QA 관점에서 확인할 핵심 리스크</strong>: 전투 이탈, 재화 구매, 모집 결과 처리</li>
-</ul>
-
-<h3>참고 자료</h3>
+<h2>참고 자료</h2>
 <ul>
 <li>공식 사이트 / 공지: 공식 카페 <a href="https://cafe.naver.com/trickcal">cafe.naver.com/trickcal</a>, 네이버 게임 라운지 <a href="https://game.naver.com/lounge/Trickcal/home">game.naver.com/lounge/Trickcal</a></li>
 <li>스토어 페이지: <a href="https://apps.apple.com/kr/app/id6443824730">App Store 트릭컬 리바이브</a></li>

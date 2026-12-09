@@ -6,42 +6,50 @@
 <title>도깨비의 세계 분석 | 포트폴리오 과제</title>
 <meta name="description" content="도깨비의 세계 게임 분석서">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@600;900&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../class.css">
 </head>
 <body>
 <main class="page">
 <a class="back" href="../">목록으로</a>
+<header class="doc-head">
 <h1>도깨비의 세계 게임 분석서</h1>
-<dl class="meta">
-<dt>개발 / 서비스</dt><dd>슈퍼캣 / 카카오게임즈</dd>
-<dt>장르</dt><dd>MMORPG</dd>
-<dt>플랫폼</dt><dd>모바일 (Android / iOS)</dd>
-<dt>출시</dt><dd>2026-10-08</dd>
-<dt>분석 기간</dt><dd>2026-11-25 ~ 2026-11-27</dd>
-</dl>
+<p class="lede">슈퍼캣이 개발하고 카카오게임즈가 서비스하는 MMORPG를 2026년 11월 25일부터 27일까지 플레이하며 정리했습니다.</p>
+</header>
+
+<section class="verdict" aria-labelledby="h-verdict">
+<h2 id="h-verdict">결론</h2>
+<ul>
+<li>퀘스트를 따라 사냥하며 스킬을 모으고, 같은 스타일 스킬 3개로 신식 개방을 켜서 보스와 문파 콘텐츠로 넘어가는 흐름이라 초반 성장 방향이 분명함</li>
+<li>스킬 스타일과 신식 개방 조건이 처음에는 한눈에 보이지 않아, 어떤 스킬을 모아야 하는지 확인이 필요한 순간이 있음</li>
+<li>직업 없이 스킬 조합으로 전투 스타일을 정하는 구조와 전통 설화 소재는 인상적이지만, 자동 사냥 중심의 진행은 다른 모바일 MMORPG와 크게 다르지 않음</li>
+<li><strong>개선 제안</strong>: 스킬 장착 화면에서 스타일별 보유 수와 신식 개방까지 남은 개수를 바로 보여주기</li>
+<li><strong>QA 관점에서 확인할 핵심 리스크</strong>: 스킬 교체 직후 신식 개방 효과의 적용·해제, 문파 분신의 오프라인 보상 계산, 문파 버프 만료 시점</li>
+</ul>
+</section>
 
 <h2>게임 개요</h2>
-<div class="table-wrap "><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<div class="table-wrap kv"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>게임명 / 개발사</td><td>도깨비의 세계 / 슈퍼캣 (서비스: 카카오게임즈)</td></tr>
-<tr><td>장르 / 플랫폼</td><td>MMORPG / 모바일</td></tr>
+<tr><td>장르 / 플랫폼</td><td>MMORPG / 모바일 (Android / iOS)</td></tr>
 <tr><td>분석 기간 / 버전</td><td>2026-11-25 ~ 2026-11-27 / 확인 필요</td></tr>
-<tr><td>선정 이유</td><td>출시 직후 구글 매출 1위에 오른 신작이고, 도깨비와 전통 설화를 MMORPG에 어떻게 녹였는지 보고 싶었음</td></tr>
+<tr><td>선정 이유</td><td>2026년 10월 8일 출시 직후 구글 매출 1위에 오른 신작이고, 도깨비와 전통 설화를 MMORPG에 어떻게 녹였는지 보고 싶었음</td></tr>
 <tr><td>한 줄 요약</td><td>고정 직업 없이 스킬을 골라 조합하고, 문파와 함께 성장하는 2.5D 전통 판타지 MMORPG</td></tr>
 </tbody></table></div>
 <pre class="flow">[필드 사냥·퀘스트] → [스킬·장비 획득] → [스킬 조합 변경·신식 개방] → [보스·문파 콘텐츠]</pre>
 <ul>
-<li><strong>플레이어가 반복하는 핵심 행동</strong>: 퀘스트를 따라 필드 사냥, 새로 얻은 스킬로 조합 바꾸기, 문파 활동 참여</li>
-<li><strong>분석 목적</strong>: 직업 대신 스킬 조합으로 전투를 만드는 구조가 초반에 어떻게 안내되는지 확인</li>
 <li><strong>배경</strong>: 네이버 웹소설·웹툰 '멸귀수도전' IP를 쓰고, 원작보다 약 300년 앞선 시대를 다룬다. 2D 도트 캐릭터와 3D 배경을 섞은 2.5D 그래픽이다.</li>
 </ul>
 
 <h2>핵심 시스템</h2>
 <div class="table-wrap mid"><table><thead><tr><th>시스템</th><th>핵심 규칙</th><th>입력·소모</th><th>결과·보상</th></tr></thead><tbody>
-<tr><td>스킬 조합</td><td>고정 직업 없이 얻은 스킬을 자유롭게 골라 장착한다</td><td>보유 스킬·장착 슬롯</td><td>콘텐츠에 맞춘 전투 방식</td></tr>
-<tr><td>신식 개방</td><td>같은 스타일의 스킬 3개를 장착하면 발동한다</td><td>같은 스타일 스킬 3개</td><td>궁극기 강화 또는 스킬 효과 변화</td></tr>
-<tr><td>문파</td><td>협력 수련, 문파 버프, 선물로 구성원끼리 돕는다. 접속하지 않은 동안에도 문파 PvE 분신이 활동한다</td><td>접속 시간·문파 활동</td><td>문파 버프·협력 보상</td></tr>
-<tr><td>외형·탈것</td><td>능력치가 없는 꾸미기 요소로 운영된다</td><td>재화</td><td>캐릭터 외형 변경</td></tr>
+<tr><td>스킬 조합</td><td>고정 직업 없이 얻은 스킬을 자유롭게 골라 장착한다.</td><td>보유 스킬·장착 슬롯</td><td>콘텐츠에 맞춘 전투 방식</td></tr>
+<tr><td>신식 개방</td><td>같은 스타일의 스킬 3개를 장착하면 발동한다.</td><td>같은 스타일 스킬 3개</td><td>궁극기 강화 또는 스킬 효과 변화</td></tr>
+<tr><td>문파</td><td>협력 수련, 문파 버프, 선물로 구성원끼리 돕는다. 접속하지 않은 동안에도 문파 PvE 분신이 활동한다.</td><td>접속 시간·문파 활동</td><td>문파 버프·협력 보상</td></tr>
+<tr><td>외형·탈것</td><td>능력치가 없는 꾸미기 요소로 운영된다.</td><td>재화</td><td>캐릭터 외형 변경</td></tr>
 </tbody></table></div>
 <div class="table-wrap mid"><table><thead><tr><th>재화 / 데이터</th><th>획득처</th><th>소비처</th><th>게임에 미치는 영향</th></tr></thead><tbody>
 <tr><td>사냥 보상(경험치·장비)</td><td>필드 사냥·퀘스트</td><td>레벨 업·장비 교체</td><td>성장 속도와 다음 지역 진입 시점</td></tr>
@@ -62,18 +70,9 @@
 </tbody></table></div>
 <ul>
 <li><strong>차별화 포인트</strong>: 직업 선택 없이 스킬 조합과 신식 개방으로 전투 스타일을 정하는 구조, 그리고 한국 전통 설화 소재</li>
-<li><strong>아쉬운 점</strong>: 스킬 스타일과 신식 개방 조건이 처음에는 한눈에 보이지 않아 어떤 스킬을 모아야 하는지 헷갈림</li>
 </ul>
 
-<h2>결론</h2>
-<ul>
-<li><strong>종합 평가</strong>: 자동 사냥 중심의 모바일 MMORPG 틀은 유지하면서, 스킬 조합과 전통 소재로 다른 MMORPG와 구분되는 인상을 만든 게임</li>
-<li><strong>가장 인상적인 점</strong>: 같은 스타일 스킬 3개라는 단순한 조건으로 스킬 수집에 목표를 준 신식 개방</li>
-<li><strong>개선 제안</strong>: 스킬 장착 화면에서 스타일별로 보유 수와 신식 개방까지 남은 개수를 바로 보여주기</li>
-<li><strong>QA 관점에서 확인할 핵심 리스크</strong>: 스킬 교체 직후 신식 개방 효과의 적용·해제, 문파 분신의 오프라인 보상 계산, 문파 버프 만료 시점</li>
-</ul>
-
-<h3>참고 자료</h3>
+<h2>참고 자료</h2>
 <ul>
 <li>출시 보도: 카카오게임즈, '도깨비의세계' 정식 출시 (머니투데이방송, 2026-10-08)</li>
 <li>시스템 소개: 스킬 조합, 신식 개방, 문파 시스템 관련 보도 (엑스포츠뉴스, 게임메카)</li>
